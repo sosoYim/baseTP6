@@ -4,33 +4,37 @@ title: Programme
 ---
 <section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Programme</h1><p class="lead mb-0">Retrouvez les conférences, ateliers et démonstrations de la journée.</p></div></section>
 <section class="container py-5">
-   <!-- TODO : parcourir les sessions -->
-    <article class="session-card">
+   {%for session in site.data.sessions %}
+    <article class="session-card {% if session.kind == 'pleniere' %}bg-primary-subtle{% endif %}">
       <div class="d-flex flex-column flex-md-row gap-3">
 
         <div class="session-time">
-          <!-- TODO : afficher l'heure de début et de fin -->
+          {{ session.time }} - {{ session.end }}
         </div>
 
         <div class="flex-grow-1">
 
           <h2 class="h5 section-title">
-            <!-- TODO : afficher le titre de la session -->
+            {{ session.title}}
           </h2>
 
           <p class="text-secondary small">
-            <!-- TODO : afficher la salle -->
+            {{ session.room}}
           </p>
 
-          <!-- TODO : parcourir les communications de la session -->
-
-          <div class="border-top pt-2 mt-2">
-            <!-- TODO : afficher le titre de la communication -->
-            <!-- TODO : retrouver et afficher l'intervenant -->
-          </div>
-
+          {% for talk in session.talks%}
+            <div class="border-top pt-2 mt-2 d-flex align-items-center gap-2">
+              <div class="fw-bold">{{ talk.title}}</div> 
+              {% assign speaker = site.data.speakers | where: "id", talk.speaker | first %}
+              {% if speaker %}
+              <div class="text-secondary small">{{ speaker.name}}</div>
+              {% else %}
+              <div class="text-danger">Intervenant à préciser </div>
+              {% endif %}
+               
+            </div>
+          {% endfor %}
         </div>
-      </div>
-    </article>
-   <!-- Fin TODO : parcourir les sessions -->
+      </article>
+    {% endfor %}
   </section>
