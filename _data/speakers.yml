@@ -1,20 +1,27 @@
-- id: alice-martin
-  name: "Alice Martin"
-  affiliation: "Laboratoire LIRIS"
-  role: "Maîtresse de conférences"
-  topic: "Reconstruction 3D"
-  bio: "Ses travaux portent sur la reconstruction de scènes et l'analyse géométrique."
+# - id: alice-martin
+#   name: "Alice Martin"
+#   affiliation: "Laboratoire LIRIS"
+#   role: "Maîtresse de conférences"
+#   topic: "Reconstruction 3D"
+#   bio: "Ses travaux portent sur la reconstruction de scènes et l'analyse géométrique."
 
-- id: karim-benali
-  name: "Karim Benali"
-  affiliation: "Studio PixelLab"
-  role: "Ingénieur R&D"
-  topic: "Vision par ordinateur"
-  bio: "Il développe des méthodes d'analyse d'images pour des applications industrielles."
+# - id: karim-benali
+#   name: "Karim Benali"
+#   affiliation: "Studio PixelLab"
+#   role: "Ingénieur R&D"
+#   topic: "Vision par ordinateur"
+#   bio: "Il développe des méthodes d'analyse d'images pour des applications industrielles."
 
-- id: claire-durand
-  name: "Claire Durand"
-  affiliation: "Université Lumière Lyon 2"
-  role: "Enseignante-chercheuse"
-  topic: "Multimédia interactif"
-  bio: "Elle s'intéresse aux interfaces immersives et aux nouvelles formes d'interaction."
+# - id: claire-durand
+#   name: "Claire Durand"
+#   affiliation: "Université Lumière Lyon 2"
+#   role: "Enseignante-chercheuse"
+#   topic: "Multimédia interactif"
+#   bio: "Elle s'intéresse aux interfaces immersives et aux nouvelles formes d'interaction."
+
+# - id: sohyung-yim
+#   name: "Sohyung Yim"
+#   affiliation: "Seoul National University"
+#   role: "Professor"
+#   topic: "Design for robotics"
+#   bio: "She is a professor in the Department of Computer Science and Engineering at Seoul National University."
